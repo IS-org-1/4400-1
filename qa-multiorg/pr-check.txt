@@ -1,0 +1,1 @@
+SEAL-3737 QA: check that a PR still creates a ticket with the right owner after multi-org.
